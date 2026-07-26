@@ -18,7 +18,7 @@ oder
   
 ## Seeds und Settings
 
-Run 1:  
+### Run 1  
   
 Cillisans:  
 Pokemon Y  
@@ -30,7 +30,8 @@ Pokemon X
 Seed: ```72624806093918```  
 Settings: ```425AQgEIgKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOSBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFiw3EZkAAAAAA==```  
 
-Run 2 hat sich selber zerlegt  
+### Run 2 hat sich selber zerlegt  
+
 ~~Run 2:~~  
   
 NOTIZ: Die bereits randomized Rom wurde noch einmal randomized  
@@ -44,7 +45,7 @@ Pokemon X
 Seed: ```80502110452743```  
 Settings: ```425AQgEYkJlAZ4CwQIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFjfXN2oAAAAAA==```  
   
-Run 2.2:  
+### Run 2.2  
 
 Cillisans:  
 Pokemon Y  
