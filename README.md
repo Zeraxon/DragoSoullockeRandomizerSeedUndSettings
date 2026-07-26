@@ -1,5 +1,7 @@
 # Pokémon X & Y Randomizer Soullocke Von Das_Dragonir_aka_Skul  und Cillisans  
   
+<https://www.twitch.tv/das_dragonir_aka_skul>  
+
 ## Vorwort  
   
 Für die Randomization benötigt ihr  
@@ -15,6 +17,8 @@ oder
 <https://github.com/AzaharPlus/AzaharPlus/releases>
   
 ## Seeds und Settings
+
+Run 1:  
   
 Cillisans:  
 Pokemon Y  
@@ -26,4 +30,16 @@ Pokemon X
 Seed: ```72624806093918```  
 Settings: ```425AQgEIgKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOSBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFiw3EZkAAAAAA==```  
 
+Run 2:  
+NOTIZ: Die bereits randomized Rom wurde noch einmal randomized  
+Cillisans:  
+Pokemon Y  
+Seed: ``` ```  
+Settings: ``` ```  
+  
+Drago:  
+Pokemon X  
+Seed: ``` ```  
+Settings: ``` ```  
+  
 > Zera war hier, der hat schließlich dieses tolle dokument gemacht :Kappa:
