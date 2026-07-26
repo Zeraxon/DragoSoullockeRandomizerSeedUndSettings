@@ -56,5 +56,17 @@ Drago:
 Pokemon X  
 Seed: ```149612981931600```  
 Settings: ```425AQgEYkKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFh48oNQAAAAAA==```  
+
+### Run 3
+  
+Cillisans:  
+Pokemon Y  
+Seed: ```169455941269435```  
+Settings: ```425AAgEYkKKAo0CkAIEAALkIAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFkdRMljAAAAAA==```  
+  
+Drago:  
+Pokemon X  
+Seed: ```185128644405446```  
+Settings: ```425AQgEYkKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFh48oNQAAAAAA==```  
   
 > Zera war hier, der hat schließlich dieses tolle dokument gemacht :Kappa:
