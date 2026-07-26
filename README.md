@@ -18,7 +18,7 @@ oder
   
 ## Seeds und Settings
 
-### Run 1  
+### Run 1 (Beendet durch Knarksel, welches gegen Letarking verloren hat)  
   
 Cillisans:  
 Pokemon Y  
@@ -30,7 +30,7 @@ Pokemon X
 Seed: ```72624806093918```  
 Settings: ```425AQgEIgKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOSBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFiw3EZkAAAAAA==```  
 
-### Run 2 hat sich selber zerlegt  
+### Run 2 (hat sich selber zerlegt, siehe notiz)  
 
 ~~Run 2:~~  
   
@@ -45,7 +45,7 @@ Pokemon X
 Seed: ```80502110452743```  
 Settings: ```425AQgEYkJlAZ4CwQIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFjfXN2oAAAAAA==```  
   
-### Run 2.2  
+### Run 2.2  (Wonneira died in a horrible way)  
 
 Cillisans:  
 Pokemon Y  
@@ -57,7 +57,7 @@ Pokemon X
 Seed: ```149612981931600```  
 Settings: ```425AQgEYkKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFh48oNQAAAAAA==```  
 
-### Run 3
+### Run 3  
   
 Cillisans:  
 Pokemon Y  
