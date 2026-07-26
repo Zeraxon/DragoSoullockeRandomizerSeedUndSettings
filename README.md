@@ -30,7 +30,8 @@ Pokemon X
 Seed: ```72624806093918```  
 Settings: ```425AQgEIgKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOSBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFiw3EZkAAAAAA==```  
 
-Run 2:  
+Run 2 hat sich selber zerlegt  
+~~Run 2:~~  
   
 NOTIZ: Die bereits randomized Rom wurde noch einmal randomized  
 Cillisans:  
@@ -42,5 +43,17 @@ Drago:
 Pokemon X  
 Seed: ```80502110452743```  
 Settings: ```425AQgEYkJlAZ4CwQIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFjfXN2oAAAAAA==```  
+  
+Run 2.2:  
+
+Cillisans:  
+Pokemon Y  
+Seed: ```23379295229159```  
+Settings: ```425AAgEYkKKAo0CkAIEAALkIAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFkdRMljAAAAAA==```  
+  
+Drago:  
+Pokemon X  
+Seed: ```149612981931600```  
+Settings: ```425AQgEYkKKAo0CkAIEAALkoAARAwEUAAAUAEAEAAIS/////wAAEQjkBOTBAAgJ5AcHAOQABRABAAEBAAAAAAAKAAABKAlQb2tlbW9uIFh48oNQAAAAAA==```  
   
 > Zera war hier, der hat schließlich dieses tolle dokument gemacht :Kappa:
